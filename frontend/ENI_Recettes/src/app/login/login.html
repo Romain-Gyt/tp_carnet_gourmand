@@ -1,0 +1,31 @@
+<header class="header">
+  <div class="header__inner">
+    <a class="brand" routerLink="/">🍳 Le Carnet Gourmand</a>
+    <a class="back" routerLink="/">← Retour</a>
+  </div>
+</header>
+
+<main class="page">
+  <form class="form" (submit)="$event.preventDefault(); onSubmit($event)">
+    <h1>Connexion</h1>
+
+    @if (error()) {
+      <p class="error">{{ error() }}</p>
+    }
+
+    <div class="field">
+      <label for="username">Pseudo</label>
+      <input id="username" name="username" type="text" required />
+    </div>
+
+    <div class="field">
+      <label for="password">Mot de passe</label>
+      <input id="password" name="password" type="password" required />
+    </div>
+
+    <button type="submit" class="btn btn--primary">Se connecter</button>
+    <p class="switch-link">
+      <a routerLink="/register">Pas encore de compte ? S'inscrire</a>
+    </p>
+  </form>
+</main>
