@@ -16,7 +16,16 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = 'django-insecure-gd$2t(p(!n!!-(mry3uvh$4@6v583f^6g$ci+=+g5g2behc(49'
 DEBUG = True
-ALLOWED_HOSTS = ['localhost', '127.0.0.1']
+ALLOWED_HOSTS = [
+    'localhost',
+    '127.0.0.1',
+    'tp-carnet-gourmand.onrender.com',
+]
+
+CORS_ALLOWED_ORIGINS = [
+    'http://localhost:4200',
+    'https://tp-carnet-gourmand-1.onrender.com',
+]
 
 INSTALLED_APPS = [
     'django.contrib.admin',
