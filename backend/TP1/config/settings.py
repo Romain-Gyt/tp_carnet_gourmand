@@ -27,6 +27,9 @@ CORS_ALLOWED_ORIGINS = [
     'https://tp-carnet-gourmand-1.onrender.com',
 ]
 
+STATIC_URL = 'static/'
+STATIC_ROOT = BASE_DIR / 'staticfiles'
+
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
