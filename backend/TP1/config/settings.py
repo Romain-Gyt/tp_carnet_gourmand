@@ -15,7 +15,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = 'django-insecure-gd$2t(p(!n!!-(mry3uvh$4@6v583f^6g$ci+=+g5g2behc(49'
-DEBUG = True
+DEBUG = False
 ALLOWED_HOSTS = [
     'localhost',
     '127.0.0.1',
@@ -29,6 +29,10 @@ CORS_ALLOWED_ORIGINS = [
 
 STATIC_URL = 'static/'
 STATIC_ROOT = BASE_DIR / 'staticfiles'
+
+CSRF_TRUSTED_ORIGINS = [
+    'https://tp-carnet-gourmand.onrender.com',
+]
 
 INSTALLED_APPS = [
     'django.contrib.admin',
